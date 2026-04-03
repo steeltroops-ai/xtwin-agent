@@ -1,0 +1,1 @@
+"""Posting automation feature module."""
